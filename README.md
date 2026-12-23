@@ -33,6 +33,12 @@ Slicers on the analysis pages help users explore the data in detail.
 
 <img width="2090" height="2200" alt="Dashboard_All_Pages" src="https://github.com/user-attachments/assets/e6f632a2-42f6-4c24-8b4c-06c4e54ff754" />
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=70&text=%F0%9F%8E%AC%20Demo%20Video&fontSize=28&fontColor=ffffff" alt="🎬 Demo Video" width="100%">
+
+<p align="center">
+<a href="https://drive.google.com/file/d/1ee5JPfXbZvt7WvjGUtXTg0l02U_96gR-/view?usp=sharing"><img src="https://img.shields.io/badge/%E2%96%B6%20Watch%20Video-Here-FF2BC2?style=for-the-badge" alt="Watch Video Here"></a>
+</p>
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=45&text=%E2%9D%93%20Business%20Questions%20Answered&fontSize=20&fontColor=ffffff" alt="❓ Business Questions Answered" width="100%">
 
