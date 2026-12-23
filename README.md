@@ -31,6 +31,9 @@ All of these topics are brought together in one report.<br>
 A Home Page lets users move easily from one analysis page to another.<br>
 Slicers on the analysis pages help users explore the data in detail.
 
+<img width="2090" height="2200" alt="Dashboard_All_Pages" src="https://github.com/user-attachments/assets/e6f632a2-42f6-4c24-8b4c-06c4e54ff754" />
+
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=45&text=%E2%9D%93%20Business%20Questions%20Answered&fontSize=20&fontColor=ffffff" alt="❓ Business Questions Answered" width="100%">
 
 
@@ -76,6 +79,9 @@ The other two are Performance Promotion and Executive Summary.<br>
 One click takes the user directly to the required topic.<br>
 In Power BI Desktop, hold Ctrl while clicking a button.
 
+<img width="500" height="300" alt="HOME PAGE PR4 " src="https://github.com/user-attachments/assets/a64cac85-0321-4f2e-a9c7-d7d4ef24ee8a" />
+
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=70&text=%F0%9F%91%A5%202.%20Workforce%20Overview&fontSize=28&fontColor=ffffff" alt="👥 2. Workforce Overview" width="100%">
 
 <p align="center"><img src="screenshots/p2.png" alt="👥 2. Workforce Overview" width="90%"></p>
@@ -89,6 +95,9 @@ The gender split is 30,388 male and 19,612 female employees.<br>
 The New Hires trend shows how recruitment records change over time.<br>
 A department-wise matrix brings headcount, attrition, salary and tenure together.<br>
 Slicers let you filter by year, quarter, city, gender, department and job level.
+
+<img width="692" height="496" alt="WORKFORCE OVERVIEW " src="https://github.com/user-attachments/assets/05f589ee-d25f-4b40-8bdb-76c59de2762e" />
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=45&text=%F0%9F%93%8A%20KPI%20Cards&fontSize=20&fontColor=ffffff" alt="📊 KPI Cards" width="100%">
 
@@ -128,6 +137,9 @@ Exits can be compared by department, gender, job level and city.<br>
 Five exit reasons are tracked, led closely by Better Salary and Relocation.<br>
 The detail table places attrition, tenure and retention side by side.<br>
 It helps HR decide where retention efforts should be studied first.
+
+<img width="700" height="481" alt="ATTRITION AND RETENTION " src="https://github.com/user-attachments/assets/5c2adfd0-da5b-4cb0-a624-79ba47ad788d" />
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=45&text=%F0%9F%93%8A%20KPI%20Cards&fontSize=20&fontColor=ffffff" alt="📊 KPI Cards" width="100%">
 
@@ -179,6 +191,9 @@ Pay is compared by department, job level, gender and city.<br>
 Salary slabs and the experience-versus-salary scatter show how pay is spread.<br>
 The summary table breaks payroll down by business unit and job level.
 
+<img width="700" height="472" alt="COMPENSATION ANALYTICS " src="https://github.com/user-attachments/assets/23b6600e-8db4-4e60-8ce3-4e24b7c7971a" />
+
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=45&text=%F0%9F%93%8A%20KPI%20Cards&fontSize=20&fontColor=ffffff" alt="📊 KPI Cards" width="100%">
 
 | KPI Card | Value (no filters) |
@@ -218,6 +233,8 @@ About 24.5% of employees have been promoted at least once.<br>
 Training completion stands at 92% of all training records.<br>
 Promotions and high performers are compared across departments and cities.<br>
 The Talent Scorecard combines these measures by department and job level.
+<img width="700" height="478" alt="PERFOMANCE PROMOTION " src="https://github.com/user-attachments/assets/a85e1158-4634-40b9-9a3d-558fa7d05946" />
+
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12002b,50:6a0dad,100:ff2bc2&height=45&text=%F0%9F%93%8A%20KPI%20Cards&fontSize=20&fontColor=ffffff" alt="📊 KPI Cards" width="100%">
 
